@@ -1,5 +1,6 @@
-import javax.jms.*;
 import org.apache.activemq.ActiveMQConnectionFactory;
+
+import javax.jms.*;
 
 public class JMSConsumer {
     public static void main(String[] args) {

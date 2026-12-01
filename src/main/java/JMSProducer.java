@@ -1,5 +1,6 @@
-import javax.jms.*;
 import org.apache.activemq.ActiveMQConnectionFactory;
+
+import javax.jms.*;
 
 public class JMSProducer {
     public static void main(String[] args) {
@@ -22,7 +23,7 @@ public class JMSProducer {
             producer = session.createProducer(topic);
             producer.setDeliveryMode(DeliveryMode.NON_PERSISTENT);
 
-            TextMessage message = session.createTextMessage("Hello World! From: Yassine Ben Moallem");
+            TextMessage message = session.createTextMessage("Hello World! From: Yassine Ben Maalem");
 
             producer.send(message);
             System.out.println(" Message envoyé avec succès : " + message.getText());
